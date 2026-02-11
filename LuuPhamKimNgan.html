@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12D5_LƯU PHẠM KIM NGÂN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --glass: rgba(255, 255, 255, 0.15);
+            --text: #ffffff;
+            --accent: #ffcb6b;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text);
+            /* Nền Gradient chuyển động cực ảo */
+            background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #702283);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            background: var(--glass);
+            backdrop-filter: blur(15px); /* Hiệu ứng kính mờ */
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        /* Tiêu đề & Avatar */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid var(--accent);
+            padding: 5px;
+            transition: transform 0.5s ease;
+        }
+
+        .profile-img:hover { transform: rotate(10deg) scale(1.1); }
+
+        h1 {
+            font-family: 'Nunito', sans-serif;
+            font-size: 4rem;
+            color: var(--accent);
+            margin: 10px 0;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        /* Đồng hồ đếm ngược */
+        .countdown-box {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        #timer {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        /* Bố cục nội dung */
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 40px;
+        }
+
+        h2 { border-bottom: 2px solid var(--accent); display: inline-block; }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* Nút tương tác */
+        .btn-contact {
+            display: inline-block;
+            padding: 10px 25px;
+            background: var(--accent);
+            color: #2c5364;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-contact:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(255,203,107,0.4); }
+
+        @media (max-width: 768px) { .main-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="mèo.jpg" alt="ngân" class="profile-img">
+        <h1>SỐ ĐẶC BIỆT | PROFILE CỦA BẢN THÂN TỚ 😉</h1>
+        <p><i>Nơi những giấc mơ bắt đầu...</i></p>
+    </header>
+
+    <div class="countdown-box">
+        <div>⏳ Đếm ngược kỳ thi THPT Quốc gia 2026:</div>
+        <div id="timer">Loading...</div>
+    </div>
+
+    <div class="main-grid">
+        <section>
+            <h2>Giới Thiệu</h2>
+            <div class="card">
+                <p><strong><em> Họ & tên: </em></strong>  Lưu Phạm Kim Ngân</p>
+                <p><strong><em> Lớp: </em></strong> 12D5 - Mình là thành viên của tổ 2!</p>
+                <p><strong><em>Trường:</em></strong> THPT Nguyễn Khuyến - TP Vũng Tàu| Hồ Chí Minh</p>
+                <p><strong><em>Mục tiêu: </em></strong> </p> <p> - Tốt Nghiệp Cấp 3</p> <p> - Đỗ Đại Học</p> <p>- Tích Được 1 Số Tiền Riêng Của Bản Thân và ĐI CHƠI!!!</p>
+                <p><strong>Năng Khiếu:</strong> </p> <p> - Chơi Banh Đũa <p> - Chơi Đàn Kalimba</p> <p> - Hài Nhạt</p>
+                <p><strong>Email liên hệ:</strong> </p> <p> kimng2538@gmail.com</p>
+            </div>
+            <h2> <em> Sở thích </em></h2>
+            <div class="card">
+                ⭐ Chơi Block Blast!<br>
+                ⭐ Chụp ảnh 📷<br>
+                ⭐ Nghe list nhạc riêng 🎵 <br>
+                ⭐ Chơi với mèo<br>
+                ⭐ Ăn đồ ngọt<br>
+                ⭐ Nấu Ăn <br>
+                ⭐ Đọc Tiểu Thuyết📚<br>
+                <body>
+                    <p>
+                       - Thời khóa biểu cửa lớp mình nè:
+                      <p> <a href="TKB.html"> Thời Khóa Biểu </a> </p>
+            </p>
+        </body>
+            </div>
+        </section>
+
+        <section>
+            <h2>Mình sẽ giới thiệu về 1 số địa danh nổi tiếng của Thành phố Hồ Chí MInh nhé!</h2>
+            <div class="card">
+                <p style="line-height: 1.8;">
+                <p class="handwritten" style="font-family: 'Dancing Script'; font-size: 1.5rem; color: var(--accent);">  1.Dinh Độc Lập
+           <p> -Dinh Độc Lập hay còn gọi là hội trường Thống Nhất, đây là một công trình được xây dựng bởi người Pháp, từ thời Pháp thuộc. </p> 
+           <p> -Đối với người dân Sài Gòn, Dinh Độc Lập là một di tích lịch sử mang ý nghĩa hòa bình và toàn vẹn lãnh thổ. Nơi đây đã được công nhận là 1 trong 10 di tích quốc gia đặc biệt của Việt Nam vào năm 2009.</p>
+
+          -Dinh Độc Lập là nơi trưng bày và lưu giữ những hình ảnh, hiện vật giá trị từ những năm của thế kỷ 19 theo từng chủ đề khác nhau. Đặc biệt nơi đây vẫn còn giữ nguyên nội thất của những căn phòng quan trọng như phòng khánh tiết, phòng nội các,....
+                </p>
+                <style type="text/css">
+                    .bl {display: block;}
+                </style>
+                <body>
+                    <img src="dinhdoclap.jpg" alt="dinh độc lập" width="600" height="400">
+                    <p class="bl"> <em> Dinh Độc Lập </em> </p>
+                </body>
+                <p>
+                 <p class="handwritten" style="font-family: 'Dancing Script'; font-size: 1.5rem; color: var(--accent);">  2.Địa Đạo Củ Chi.
+                    <p> -Địa đạo Củ Chi là di tích lịch sử nằm ở ngoại ô, cách trung tâm Tp.HCM khoảng 70km. Đây là một trong những điểm nên đến ở Sài Gòn được yêu thích, đặc biệt là đối với các du khách nước ngoài.
+
+                  <p> -Nơi đây là di tích quốc gia đặc biệt, gắn liền với lịch sử chiến tranh Việt Nam, từng là căn cứ địa quan trọng và cũng là nơi sinh hoạt chung bao gồm bệnh xá, nhà bếp, nơi làm việc,… của quân đội ta trong cuộc kháng chiến chống quân xâm lược, giành lại toàn vẹn lãnh thổ.
+                </p>
+                <style type="text/css">
+                    .bl {display: block;}
+                </style>
+                <body>
+                    <img src="cuchi.png" alt="địa đạo củ chi" width="600" height="400">
+                    <p class="bl"> <em> Địa Đạo Củ Chi </em> </p>
+                </body>
+                <p class="handwritten" style="font-family: 'Dancing Script'; font-size: 1.5rem; color: var(--accent);">  3. Chợ Bến Thành
+                    <p> -Chợ Bến Thành buôn bán tất tần tật những mặt hàng từ thực phẩm, vải vóc, quần áo, đồ gia dụng, đặc sản Sài Gòn,… và quan trọng là khu ẩm thực cực kỳ hấp dẫn ở chợ và những góc check in ấn tượng sẽ làm bạn luôn muốn lưu lại nơi đây thật lâu.
+                        <style type="text/css">
+                    .bl {display: block;}
+                </style>
+                <body>
+                    <img src="chợ.jpg" alt="chợ bến thành" width="600" height="400">
+                    <p class="bl"> <em> Chợ Bến Thành </em> </p>
+                </body>
+                <p class="handwritten" style="font-family: 'Dancing Script'; font-size: 1.5rem; color: var(--accent);">  4. Thảo Cầm Viên
+                    <p> -Một địa điểm du lịch thành phố Hồ Chí Minh phù hợp cho mọi lứa tuổi đó là Thảo Cầm Viên. Đây là khu bảo tồn động thực vật lớn ở trung tâm thành phố, có không gian rộng rãi với những khu vui chơi giải trí, khu nuôi dưỡng động vật hoang dã, khu trồng và chăm sóc thực vật,...rất thoáng mát.</p>
+                <style type="text/css">
+                    .bl {display: block;}
+                </style>
+                <body>
+                    <img src="thaocamvien.webp" alt="thảo cầm viên" width="600" height="400">
+                    <p class="bl"> <em> Thảo Cầm Viên</em> </p>
+                </body>
+                <p class="handwritten" style="font-family: 'Dancing Script'; font-size: 1.5rem; color: #ffa500;">
+                    Và có nhiều địa điểm khác nữa,..mà bạn có thể tìm hiểu thêm.
+                </p>
+            </div>
+
+           <p>
+            <!-- PHẦN KHUNG GỬI LỜI NHẮN -->
+<div class="box">
+    <h2>Gửi Lời Nhắn Cho Mình </h2>
+    <p>Nếu cậu có điều gì muốn gửi tới mình hoặc góp ý thì có thể nhắn vào khung nhé:3</p>
+    
+    <form id="messageForm" style="display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
+        <input type="text" id="name" placeholder="Tên của cậu ..." required 
+            style="padding: 15px; border-radius: 20px; border: 3px solid #4a4a4a; font-family: 'DynaPuff'; font-size: 1.1rem;">
+        
+        <textarea id="message" rows="4" placeholder="Lời nhắn gửi và góp ý..." required
+            style="padding: 15px; border-radius: 20px; border: 3px solid #4a4a4a; font-family: 'DynaPuff'; font-size: 1.1rem; resize: none;"></textarea>
+        
+        <button type="submit" id="sendBtn" class="contact-btn" style="cursor: pointer; width: 100%; border: none;">
+            Gửi tới tớ!!
+        </button>
+    </form>
+</div>
+
+<!-- THÔNG BÁO GỬI THÀNH CÔNG (POPUP) -->
+<div id="successPopup" class="popup-overlay">
+    <div class="popup-content">
+        <div style="font-size: 50px;">🎉</div>
+        <h3>Gửi thành công rồi nha!</h3>
+        <p>Cảm ơn cậu đã để lại lời nhắn dễ thương này. Chúc cậu một ngày thật chill!</p>
+        <button onclick="closePopup()" class="contact-btn" style="border: none; margin-top: 10px;">Đóng lại ✨</button>
+    </div>
+</div>
+
+<body>
+    <footer>
+    <p class="copyright">
+        &copy; 2026 | Lưu Phạm Kim Ngân-12D5
+    </p>
+    <style>
+  footer {
+    width: 100%;
+    padding: 40px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.copyright {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8); /* Màu trắng mờ để tinh tế hơn */
+    letter-spacing: 1px;
+    /* Hiệu ứng đổ bóng nhẹ để dễ đọc trên nền cực quang */
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    display: inline-block;
+    padding-top: 20px;
+}
+
+.brand {
+    font-weight: bold;
+    color: #ff8ab4; /* Màu hồng Pastel để nhấn mạnh tên thương hiệu */
+    transition: 0.3s;
+}
+
+.brand:hover {
+    color: #00d2ff; /* Đổi màu xanh khi di chuột vào */
+    text-decoration: underline;
+}
+
+    </style>
+</footer>
+
+</body>
+<style>
+    /* CSS CHO POPUP THÔNG BÁO */
+    .popup-overlay {
+        display: none;
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        backdrop-filter: blur(8px);
+        z-index: 2000;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .popup-content {
+        background: white;
+        padding: 40px;
+        border-radius: 40px;
+        border: 4px solid #ff8ab4;
+        text-align: center;
+        color: #333;
+        max-width: 400px;
+        animation: popShow 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    @keyframes popShow {
+        from { transform: scale(0.5); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    /* Hiệu ứng focus cho ô nhập liệu */
+    input:focus, textarea:focus {
+        outline: none;
+        border-color: #00d2ff !important;
+        box-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+    }
+</style>
+
+<script>
+    const messageForm = document.getElementById('messageForm');
+    const sendBtn = document.getElementById('sendBtn');
+    const successPopup = document.getElementById('successPopup');
+
+    messageForm.addEventListener('submit', function(e) {
+        e.preventDefault(); // Ngăn trang web tải lại
+
+        // Thay đổi trạng thái nút bấm
+        sendBtn.innerHTML = "Đang gửi... ⏳";
+        sendBtn.style.opacity = "0.7";
+        sendBtn.disabled = true;
+
+        // Giả lập thời gian gửi dữ liệu (2 giây)
+        setTimeout(() => {
+            // Hiện Popup thông báo
+            successPopup.style.display = 'flex';
+            
+            // Reset form và nút bấm
+            messageForm.reset();
+            sendBtn.innerHTML = "Gửi Đi Luôn! 🚀";
+            sendBtn.style.opacity = "1";
+            sendBtn.disabled = false;
+        }, 1500);
+    });
+
+    function closePopup() {
+        successPopup.style.display = 'none';
+    }
+</script>
+
+        </p>
+        </section>
+    </div>
+</div>
+
+<script>
+    // Script đếm ngược đơn giản
+    const targetDate = new Date("June 25, 2026 00:00:00").getTime();
+
+    setInterval(function() {
+        const now = new Date().getTime();
+        const diff = targetDate - now;
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+        document.getElementById("timer").innerHTML = days + " ngày " + hours + "h " + mins + "m " + secs + "s ";
+    }, 1000);
+</script>
+
+</body>
+</html>
